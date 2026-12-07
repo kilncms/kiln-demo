@@ -1,3 +1,4 @@
+@font-face{font-family:"Sultana";src:url("fonts/sultana-VF.woff2") format("woff2-variations"),url("fonts/sultana-VF.woff2") format("woff2");font-weight:400 900;font-style:normal;font-display:swap}
 /* ============================================================
    Big Dill — design system
    Warm kraft-paper craft food brand. Deadpan but premium.
@@ -15,7 +16,7 @@
   --brine-ink: #21422a;  /* darker brine for footer */
 
   /* type */
-  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --display: "Sultana", Georgia, "Times New Roman", serif;
   --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* shape */
